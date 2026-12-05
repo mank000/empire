@@ -1,5 +1,13 @@
 # Монтажная Империя
 
+## Engineering overview (English)
+
+Django application for submitting and managing service requests. Notification delivery has persisted status and retries; the repository contains local checks and deployment/backup configuration.
+
+**Review:** [request and delivery models](tickets/models.py), [background tasks](tickets/tasks.py), [tests](tickets/tests.py).
+
+---
+
 Сайт компании на Django. Контент главной редактируется в админке; ссылки на мессенджеры в шапке и подвале появляются после заполнения адресов в «Настройках сайта». Заявки сохраняются в SQLite, обрабатываются менеджерами в админке и отправляются через настроенные каналы уведомлений.
 
 ## Стек
